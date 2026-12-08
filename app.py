@@ -27,12 +27,12 @@ def home():
 <html lang="en">
 <head>
     <meta charset="utf-8">
-    <title>Loksai ETA</title>
+    <title>Malvi ETA</title>
 </head>
 <body>
 
     <h1>{MESSAGE}</h1>
-    <h2>Loksai ETA</h2>
+    <h2>Malvi ETA</h2>
 
     <hr>
 
