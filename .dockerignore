@@ -1,0 +1,10 @@
+.git
+.venv
+__pycache__
+.pytest_cache
+tests
+.env
+test_app.py
+requirements-dev.txt
+kubeconfig*
+jenkins-kubeconfig*
